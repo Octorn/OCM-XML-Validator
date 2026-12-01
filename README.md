@@ -42,13 +42,13 @@ OCM XML Validator is a free and user-friendly tool designed to simplify XML vali
 
 Discover more tools designed to simplify your DayZ modding workflow:
 
-- Octorn Config Converter
-- Octorn Texture Converter
-- Octorn XML Validator
-- Octorn Config Editor
-- Octorn Types Generator
-- Octorn Types Editor
-- Octorn Addon Builder
+- OCM Config Converter
+- OCM Texture Converter
+- OCM XML Validator
+- OCM Config Editor
+- OCM Types Generator
+- OCM Types Editor
+- OCM Addon Builder
 
 ## 💬 Community & Support
 
