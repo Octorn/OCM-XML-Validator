@@ -6,7 +6,7 @@
 
 ## 📖 Description
 
-Octorn XML Validator is a free and user-friendly tool designed to simplify XML validation for DayZ modders and server owners.
+OCM XML Validator is a free and user-friendly tool designed to simplify XML validation for DayZ modders and server owners.
 
 ## ⚙️ Features
 
