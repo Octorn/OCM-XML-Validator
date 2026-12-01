@@ -1,6 +1,6 @@
 ![OCM XML Validator](Cover%20XML%20Validator.png)
 
-# Octorn XML Validator
+# OCM XML Validator
 
 **Free DayZ Modding Tool | Developed by Octorn_MODS**
 
@@ -38,7 +38,7 @@ OCM XML Validator is a free and user-friendly tool designed to simplify XML vali
 3. Launch Octorn XML Validator.
 4. Select your XML files and start validation.
 
-## 📦 Octorn DayZ Tools – Complete Bundle
+## 📦 OCM DayZ Tools – Complete Bundle
 
 Discover more tools designed to simplify your DayZ modding workflow:
 
