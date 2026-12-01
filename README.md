@@ -1,3 +1,5 @@
+![Octorn XML Validator](cover.png)
+
 # Octorn XML Validator
 
 **Free DayZ Modding Tool | Developed by Octorn_MODS**
