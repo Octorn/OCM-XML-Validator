@@ -1,4 +1,4 @@
-![Octorn XML Validator](Octorn%20XML%20Validator.png)
+![OCM XML Validator](Cover%20XML%20Validator.png)
 
 # Octorn XML Validator
 
@@ -20,7 +20,7 @@ OCM XML Validator is a free and user-friendly tool designed to simplify XML vali
 
 ## 🖼️ Screenshot
 
-![Octorn XML Validator Interface](XML%20Validator.png)
+![OCM XML Validator Interface](XML%20Validator.png)
 
 ## 📥 Download
 
