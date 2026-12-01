@@ -1,4 +1,4 @@
-![Octorn XML Validator](cover.png)
+![Octorn XML Validator](Octorn XML Validator.png)
 
 # Octorn XML Validator
 
