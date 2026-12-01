@@ -18,6 +18,10 @@ Octorn XML Validator is a free and user-friendly tool designed to simplify XML v
 - Modern and user-friendly interface
 - Portable application
 
+## 🖼️ Screenshot
+
+![Octorn XML Validator Interface](XML%20Validator.png)
+
 ## 📥 Download
 
 [Download the latest version](https://github.com/Octorn/Octorn-XML-Validator/releases/latest)
